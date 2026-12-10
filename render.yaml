@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: voxelcraft-colyseus-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: CORS_ORIGIN
+        value: "*"
+      - key: MAX_PLAYERS_DEFAULT
+        value: "16"
+      - key: RECONNECT_TIMEOUT_SEC
+        value: "20"
+      - key: AUTO_SAVE_INTERVAL_SEC
+        value: "45"

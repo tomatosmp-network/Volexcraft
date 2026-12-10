@@ -1,0 +1,37 @@
+{
+  "name": "voxelcraft-colyseus-backend",
+  "version": "2.0.0",
+  "description": "Complete Colyseus + TypeScript + WebSocket multiplayer backend for VoxelCraft 3D",
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test:two-clients": "tsx tests/two-client-test.ts"
+  },
+  "dependencies": {
+    "@colyseus/schema": "^2.0.35",
+    "@colyseus/ws-transport": "^0.15.27",
+    "@supabase/supabase-js": "^2.49.1",
+    "colyseus": "^0.15.27",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.5",
+    "@types/ws": "^8.5.13",
+    "colyseus.js": "^0.15.27",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
